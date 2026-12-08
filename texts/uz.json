@@ -1,0 +1,75 @@
+{
+  "name": "O‘zbekcha",
+  "lang": "uz",
+  "flag": "uz",
+  "title": "Drivondo Driver — Android uchun GPS taksometr ilovasi",
+  "description": "Drivondo Driver Android telefonni taksometrga aylantiradi: safar narxini GPS orqali, o‘z tarif va hududlaringiz bo‘yicha hisoblaydi. Internetsiz, reklamasiz.",
+  "og_description": "Har bir safar narxini GPS orqali, o‘zingiz sozlagan tariflar va hududlar bo‘yicha hisoblaydi.",
+  "languages_label": "Til",
+  "tagline": "Haydovchilar uchun taksometr",
+  "lead": "Drivondo Driver telefoningizni taksometrga aylantiradi. U har bir safar narxini GPS orqali hisoblaydi — masofa, vaqt va siz o‘tayotgan hudud narxlari — o‘zingiz sozlagan tariflar va hududlar bo‘yicha.",
+  "badge_alt": "Google Play orqali oling",
+  "appstore_note": "Ishlab chiqilmoqda",
+  "appstore_label": "iPhone uchun versiya ishlab chiqilmoqda",
+  "qr_alt": "QR-kod: Drivondo Driver Google Play’da",
+  "qr_caption": "Yoki kodni telefon kamerasi bilan skanerlang.",
+  "system_note": "Android 9 yoki undan yangi versiyalar uchun.",
+  "video_play": "Videoni ko‘rish",
+  "videos_other": "Namoyish safari boshqa tillarda:",
+  "videos_all": "Barcha videolar — bizning [YouTube kanalimizda](channel).",
+  "features_title": "Nimalar qila oladi",
+  "features": [
+    {
+      "title": "GPS taksometr",
+      "text": "Yo‘lda ketayotganingizda summa ekranda o‘sib boradi. Masofa, harakat vaqti va turish vaqti alohida hisoblanadi."
+    },
+    {
+      "title": "Buyurtmaning besh bosqichi",
+      "text": "Bo‘sh, mijozga yo‘lda, kutish, yo‘lda, to‘lov: bitta katta tugma keyingi bosqichga o‘tkazadi. Ko‘chadan olingan yo‘lovchi uchun alohida tugma bor."
+    },
+    {
+      "title": "O‘z tariflaringiz",
+      "text": "Kilometr yoki mil, daqiqa yoki soat uchun narxlar: chaqiruv narxi, mijozgacha yo‘l, kutish, turish, qaytish yo‘li. Bepul masofa va daqiqalar, QQS, koeffitsiyent, yaxlitlash."
+    },
+    {
+      "title": "Xaritadagi hududlar",
+      "text": "Ish joyingiz hududlarini xaritada chizing — shahar, aeroport, shahar atrofi — har biriga o‘z narxini belgilang. Mashina boshqa hududga kirsa, narx o‘zi o‘zgaradi."
+    },
+    {
+      "title": "Qo‘shimcha to‘lovlar va chegirmalar",
+      "text": "Bagaj, bolalar o‘rindig‘i, pullik yo‘l, avtoturargoh, doimiy mijoz: summa yoki foiz ko‘rinishida, safar davomida qo‘shiladi."
+    },
+    {
+      "title": "Chek, to‘lov va choychaqa",
+      "text": "Chekda jami summa nimalardan tashkil topgani ko‘rinadi. Naqd yoki karta — bir tegishda, choychaqa safar narxidan alohida hisoblanadi."
+    },
+    {
+      "title": "Buyurtmalar va kun yakuni",
+      "text": "Har bir buyurtmada chek, xaritadagi marshrut va aniq vaqtli bosqichlar saqlanadi. Kun yakuni karta, naqd pul va choychaqadan jamlanadi."
+    },
+    {
+      "title": "Safardan keyingi o‘zgartirishlar",
+      "text": "Yakunlangan buyurtmada to‘lov usuli, choychaqa, izoh va qo‘shimcha to‘lovlarni, bir hafta ichida esa hatto tarifni ham o‘zgartirish mumkin: buyurtma qayta hisoblanadi."
+    },
+    {
+      "title": "Internetsiz ishlaydi",
+      "text": "Hisob-kitob tarmoqqa bog‘liq emas: buyurtmalar, tariflar va hududlar telefonda saqlanadi, mamlakatingiz xaritasini esa yuklab olish mumkin. GPS bo‘lmasa ham vaqt hisoblanaveradi."
+    },
+    {
+      "title": "Istalgan mamlakat uchun",
+      "text": "56 til, kilometr yoki mil, o‘z valyutangiz va QQS. Yorug‘ va qorong‘i mavzu, vertikal va gorizontal ekran."
+    },
+    {
+      "title": "Hisob — xohishingizga ko‘ra",
+      "text": "Ro‘yxatdan o‘tmasangiz, hammasi telefonda qoladi. Drivondo hisobi bilan tariflar, hududlar, sozlamalar va buyurtmalar serverimizda ham saqlanadi — boshqa telefonda kerak bo‘ladi."
+    },
+    {
+      "title": "Reklamasiz",
+      "text": "Hech qanday reklama va analitika yo‘q, ma’lumotlarni sotmaymiz. Batafsil — [maxfiylik siyosatida](privacy)."
+    }
+  ],
+  "footer_privacy": "Maxfiylik siyosati",
+  "footer_delete": "Hisobni o‘chirish",
+  "trademark": "Google Play va Google Play logotipi Google LLC kompaniyasining savdo belgilaridir.",
+  "trademark_apple": "iPhone va App Store Apple Inc. kompaniyasining savdo belgilaridir."
+}

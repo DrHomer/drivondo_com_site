@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20">
+  <!-- The flag of the United Kingdom, drawn for 21 x 14 px. -->
+  <clipPath id="t"><path d="M15,10h15v10zv10h-15zh-15v-10zv-10h15z"/></clipPath>
+  <path fill="#012169" d="M0,0h30v20h-30z"/>
+  <path stroke="#fff" stroke-width="4" d="M0,0L30,20M30,0L0,20"/>
+  <path stroke="#C8102E" stroke-width="2.67" clip-path="url(#t)" d="M0,0L30,20M30,0L0,20"/>
+  <path stroke="#fff" stroke-width="6.67" d="M15,0v20M0,10h30"/>
+  <path stroke="#C8102E" stroke-width="4" d="M15,0v20M0,10h30"/>
+</svg>

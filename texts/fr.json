@@ -1,0 +1,77 @@
+{
+  "name": "Français",
+  "lang": "fr",
+  "flag": "fr",
+  "title": "Drivondo Driver — application taximètre GPS pour Android",
+  "description": "Drivondo Driver transforme votre téléphone Android en taximètre : il calcule le prix de la course par GPS, selon vos tarifs et zones. Sans Internet ni publicité.",
+  "og_description": "Calcule le prix de chaque course par GPS, avec les tarifs et les zones que vous réglez vous-même.",
+  "languages_label": "Langue",
+  "tagline": "Le taximètre pour chauffeurs",
+  "lead": "Drivondo Driver transforme votre téléphone en taximètre. Il calcule le prix de chaque course par GPS — la distance, le temps et les prix de la zone que vous traversez — avec les tarifs et les zones que vous réglez vous-même.",
+  "badge_alt": "Disponible sur Google Play",
+  "appstore_note": "En développement",
+  "appstore_label": "La version iPhone est en développement",
+  "qr_alt": "Code QR : Drivondo Driver sur Google Play",
+  "qr_caption": "Ou scannez le code avec l’appareil photo de votre téléphone.",
+  "system_note": "Pour Android 9 ou version ultérieure.",
+  "video_id": "WpVK96MWKVI",
+  "video_title": "Taximètre Drivondo : une course dans New York — zones, tarifs, pourboire et reçu",
+  "video_play": "Lire la vidéo",
+  "videos_other": "Une course de démonstration dans d’autres langues :",
+  "videos_all": "Toutes les vidéos sont sur notre [chaîne YouTube](channel).",
+  "features_title": "Ce que fait l’application",
+  "features": [
+    {
+      "title": "Un taximètre par GPS",
+      "text": "Le montant augmente à l’écran pendant que vous roulez. La distance, le temps de roulage et le temps à l’arrêt sont comptés séparément."
+    },
+    {
+      "title": "Cinq étapes d’une course",
+      "text": "Libre, approche, attente, en course, paiement : un grand bouton mène à l’étape suivante. Le client pris en maraude a son propre bouton."
+    },
+    {
+      "title": "Vos propres tarifs",
+      "text": "Prix au kilomètre ou au mile, à la minute ou à l’heure : prise en charge, approche, attente, arrêt, retour. Distance et minutes gratuites, TVA, coefficient, arrondi."
+    },
+    {
+      "title": "Des zones sur la carte",
+      "text": "Dessinez les zones de votre secteur — la ville, l’aéroport, la banlieue —, chacune avec ses prix. La voiture entre dans une autre zone et le prix change tout seul."
+    },
+    {
+      "title": "Suppléments et remises",
+      "text": "Bagages, siège enfant, péage, parking, client régulier : en montant ou en pourcentage, directement pendant la course."
+    },
+    {
+      "title": "Reçu, paiement et pourboire",
+      "text": "Le reçu montre de quoi se compose le total. Espèces ou carte en un geste ; le pourboire est compté à part de la course."
+    },
+    {
+      "title": "Courses et total du jour",
+      "text": "Chaque course garde son reçu, son trajet sur la carte et ses étapes avec l’heure exacte. Le total du jour additionne carte, espèces et pourboires."
+    },
+    {
+      "title": "Modifier après la course",
+      "text": "Dans une course terminée, vous pouvez changer le mode de paiement, le pourboire, la note, les suppléments et, pendant une semaine, même le tarif : la course est recalculée."
+    },
+    {
+      "title": "Fonctionne sans Internet",
+      "text": "Le calcul ne dépend pas du réseau : courses, tarifs et zones sont conservés sur votre téléphone, et la carte de votre pays peut être téléchargée. Sans GPS, le temps continue d’être compté."
+    },
+    {
+      "title": "Pour tous les pays",
+      "text": "56 langues, kilomètres ou miles, votre devise et la TVA. Thème clair et sombre, écran vertical et horizontal."
+    },
+    {
+      "title": "Un compte seulement si vous le voulez",
+      "text": "Sans inscription, tout reste sur votre téléphone. Avec un compte Drivondo, vos tarifs, zones, paramètres et courses sont aussi enregistrés sur notre serveur, prêts pour un autre téléphone."
+    },
+    {
+      "title": "Sans publicité",
+      "text": "Pas de publicité, pas d’outils d’analyse, et nous ne vendons pas de données. Les détails sont dans la [Politique de confidentialité](privacy)."
+    }
+  ],
+  "footer_privacy": "Politique de confidentialité",
+  "footer_delete": "Supprimer le compte",
+  "trademark": "Google Play et le logo Google Play sont des marques de Google LLC.",
+  "trademark_apple": "iPhone et App Store sont des marques d’Apple Inc."
+}

@@ -1,0 +1,89 @@
+{
+  "name": "English",
+  "lang": "en",
+  "flag": "gb",
+  "title": "Drivondo Driver — GPS taxi meter app for Android",
+  "description": "Drivondo Driver turns your Android phone into a taximeter: it counts the fare of every trip by GPS, with your own tariffs and zones. Works offline, no ads.",
+  "og_description": "Counts the fare of every trip by GPS, with tariffs and zones you set up yourself.",
+  "languages_label": "Language",
+  "tagline": "The taximeter app for drivers",
+  "lead": "Drivondo Driver turns your phone into a taximeter. It counts the fare of every trip by GPS — the distance, the time and the prices of the zone you are driving through — with tariffs and zones you set up yourself.",
+  "badge_alt": "Get it on Google Play",
+  "appstore_note": "In development",
+  "appstore_label": "The iPhone version is in development",
+  "qr_alt": "QR code: Drivondo Driver on Google Play",
+  "qr_caption": "Or scan the code with your phone’s camera.",
+  "system_note": "For Android 9 or newer.",
+  "video_id": "zaN0TYiFjDs",
+  "video_title": "Drivondo Taxi Meter: A Full Demo Trip with Zones, Receipt and Tips",
+  "video_play": "Play the video",
+  "videos_other": "A demo trip in other languages:",
+  "videos_all": "All videos are on our [YouTube channel](channel).",
+  "features_title": "What it does",
+  "features": [
+    {
+      "icon": "meter",
+      "title": "A taximeter by GPS",
+      "text": "The fare grows on the display as you drive. The distance, the time in motion and the time standing are counted separately."
+    },
+    {
+      "icon": "steps",
+      "title": "Five steps of an order",
+      "text": "Available, to pickup, waiting, on trip, payment: one large button leads to the next step. A passenger from the street has a button of their own."
+    },
+    {
+      "icon": "sliders",
+      "title": "Your own tariffs",
+      "text": "Prices per kilometre or mile and per minute or hour: the pickup fee, the drive to the passenger, waiting, standing, the way back. Free distance and minutes, VAT, a multiplier, rounding."
+    },
+    {
+      "icon": "map",
+      "title": "Zones on the map",
+      "text": "Draw the zones of your area — the city, the airport, the suburbs — each with its own prices. The car enters another zone, and the price changes by itself."
+    },
+    {
+      "icon": "percent",
+      "title": "Surcharges and discounts",
+      "text": "Luggage, a child seat, a toll road, parking, a regular customer: as an amount or a percent, added right during the trip."
+    },
+    {
+      "icon": "receipt",
+      "title": "Receipt, payment and tips",
+      "text": "The receipt shows what the total is made of. Cash or card in one tap; the tip is counted apart from the fare."
+    },
+    {
+      "icon": "calendar",
+      "title": "Orders and the day’s total",
+      "text": "Every order keeps its receipt, its route on the map and its steps with their times. The day’s total adds up card, cash and tips."
+    },
+    {
+      "icon": "edit",
+      "title": "Changes after the trip",
+      "text": "In a completed order you can change the payment method, the tip, the note, the surcharges and, within a week, even the tariff: the order is recalculated."
+    },
+    {
+      "icon": "offline",
+      "title": "Works without the internet",
+      "text": "The fare never depends on the network: orders, tariffs and zones are kept on your phone, and the map of your country can be downloaded. Without GPS the time is still counted."
+    },
+    {
+      "icon": "globe",
+      "title": "For any country",
+      "text": "56 languages, kilometres or miles, your currency and VAT. Light and dark themes, portrait and landscape."
+    },
+    {
+      "icon": "person",
+      "title": "An account only if you want one",
+      "text": "Without signing up, everything stays on your phone. With a Drivondo account your tariffs, zones, settings and orders are also saved on our server, ready for another phone."
+    },
+    {
+      "icon": "shield",
+      "title": "No ads",
+      "text": "No ads, no analytics, and we do not sell data. The details are in the [Privacy Policy](privacy)."
+    }
+  ],
+  "footer_privacy": "Privacy Policy",
+  "footer_delete": "Delete your account",
+  "trademark": "Google Play and the Google Play logo are trademarks of Google LLC.",
+  "trademark_apple": "iPhone and App Store are trademarks of Apple Inc."
+}

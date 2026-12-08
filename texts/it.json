@@ -1,0 +1,75 @@
+{
+  "name": "Italiano",
+  "lang": "it",
+  "flag": "it",
+  "title": "Drivondo Driver — app tassametro GPS per Android",
+  "description": "Drivondo Driver trasforma il telefono Android in tassametro: calcola il prezzo della corsa via GPS, con le tue tariffe e zone. Senza internet, senza pubblicità.",
+  "og_description": "Calcola il prezzo di ogni corsa con il GPS, con le tariffe e le zone che imposti tu.",
+  "languages_label": "Lingua",
+  "tagline": "Il tassametro per autisti",
+  "lead": "Drivondo Driver trasforma il tuo telefono in un tassametro. Calcola il prezzo di ogni corsa con il GPS — la distanza, il tempo e i prezzi della zona che stai attraversando — con le tariffe e le zone che imposti tu.",
+  "badge_alt": "Disponibile su Google Play",
+  "appstore_note": "In sviluppo",
+  "appstore_label": "La versione per iPhone è in sviluppo",
+  "qr_alt": "Codice QR: Drivondo Driver su Google Play",
+  "qr_caption": "Oppure inquadra il codice con la fotocamera del telefono.",
+  "system_note": "Per Android 9 o versioni successive.",
+  "video_play": "Riproduci il video",
+  "videos_other": "Una corsa dimostrativa in altre lingue:",
+  "videos_all": "Tutti i video sono sul nostro [canale YouTube](channel).",
+  "features_title": "Cosa fa",
+  "features": [
+    {
+      "title": "Tassametro con GPS",
+      "text": "L’importo cresce sul display mentre guidi. La distanza, il tempo in movimento e il tempo di sosta vengono conteggiati separatamente."
+    },
+    {
+      "title": "Cinque fasi della corsa",
+      "text": "Libero, verso il cliente, attesa, in corsa, pagamento: un unico grande pulsante porta alla fase successiva. Il cliente preso al volo ha un pulsante tutto suo."
+    },
+    {
+      "title": "Le tue tariffe",
+      "text": "Prezzi al chilometro o al miglio, al minuto o all’ora: diritto di chiamata, tragitto verso il cliente, attesa, sosta, ritorno. Distanza e minuti gratuiti, IVA, moltiplicatore, arrotondamento."
+    },
+    {
+      "title": "Zone sulla mappa",
+      "text": "Disegna le zone della tua area — la città, l’aeroporto, la periferia — ognuna con i propri prezzi. L’auto entra in un’altra zona e il prezzo cambia da solo."
+    },
+    {
+      "title": "Supplementi e sconti",
+      "text": "Bagagli, seggiolino, pedaggio, parcheggio, cliente abituale: come importo o in percentuale, aggiunti direttamente durante la corsa."
+    },
+    {
+      "title": "Ricevuta, pagamento e mance",
+      "text": "La ricevuta mostra come si compone il totale. Contanti o carta con un tocco; la mancia viene conteggiata a parte."
+    },
+    {
+      "title": "Corse e totale del giorno",
+      "text": "Ogni corsa conserva la ricevuta, il percorso sulla mappa e le fasi con i relativi orari. Il totale del giorno somma carta, contanti e mance."
+    },
+    {
+      "title": "Modifiche dopo la corsa",
+      "text": "In una corsa conclusa puoi cambiare il metodo di pagamento, la mancia, la nota, i supplementi e, entro una settimana, perfino la tariffa: la corsa viene ricalcolata."
+    },
+    {
+      "title": "Funziona senza internet",
+      "text": "Il prezzo non dipende mai dalla rete: corse, tariffe e zone restano sul telefono, e la mappa del tuo paese si può scaricare. Senza GPS il tempo continua a essere conteggiato."
+    },
+    {
+      "title": "Per qualsiasi paese",
+      "text": "56 lingue, chilometri o miglia, la tua valuta e l’IVA. Tema chiaro e scuro, schermo in verticale e in orizzontale."
+    },
+    {
+      "title": "Un account solo se lo vuoi",
+      "text": "Senza registrazione tutto resta sul telefono. Con un account Drivondo le tariffe, le zone, le impostazioni e le corse vengono salvate anche sul nostro server, pronte per un altro telefono."
+    },
+    {
+      "title": "Niente pubblicità",
+      "text": "Niente pubblicità, niente analisi, e non vendiamo i dati. I dettagli sono nell’[Informativa sulla privacy](privacy)."
+    }
+  ],
+  "footer_privacy": "Informativa sulla privacy",
+  "footer_delete": "Elimina l’account",
+  "trademark": "Google Play e il logo di Google Play sono marchi di Google LLC.",
+  "trademark_apple": "iPhone e App Store sono marchi di Apple Inc."
+}

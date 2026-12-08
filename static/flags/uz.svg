@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20">
+  <!-- The flag of Uzbekistan, drawn for 21 x 14 px: at that size the twelve
+       stars are three rows of dots. -->
+  <path fill="#0099B5" d="M0,0h30v7h-30z"/>
+  <path fill="#CE1126" d="M0,6.4h30v7.2h-30z"/>
+  <path fill="#fff" d="M0,6.9h30v6.2h-30z"/>
+  <path fill="#1EB53A" d="M0,13.6h30v6.4h-30z"/>
+  <circle fill="#fff" cx="4.6" cy="3.2" r="2.2"/>
+  <circle fill="#0099B5" cx="5.4" cy="3.2" r="1.9"/>
+  <path stroke="#fff" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="0 1.5" d="M11.5,1.6h3.1M10,3.2h4.6M8.5,4.8h6.1"/>
+</svg>

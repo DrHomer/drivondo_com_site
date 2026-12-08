@@ -1,0 +1,75 @@
+{
+  "name": "Qazaq tılı",
+  "lang": "kk-Latn",
+  "flag": "kz",
+  "title": "Drivondo Driver — Android üşın GPS taksometr",
+  "description": "Drivondo Driver Android telefonyn taksometrge ainaldyrady: sapar qūnyn GPS arqyly, öz tarifterıñız ben zonalaryñyz boiynşa esepteidı. İnternetsız, jarnamasyz.",
+  "og_description": "Är sapardyñ qūnyn GPS arqyly, özıñız baptaityn tarifter men zonalar boiynşa esepteidı.",
+  "languages_label": "Tıl",
+  "tagline": "Jürgızuşıge arnalğan taksometr",
+  "lead": "Drivondo Driver telefondy taksometrge ainaldyrady. Ol är sapardyñ qūnyn GPS arqyly esepteidı — qaşyqtyq, uaqyt jäne özıñız jürıp ötken zonanyñ bağalary — özıñız baptaityn tarifter men zonalar boiynşa.",
+  "badge_alt": "Google Play arqyly jükteñız",
+  "appstore_note": "Äzırlenude",
+  "appstore_label": "iPhone nūsqasy äzırlenude",
+  "qr_alt": "QR kody: Drivondo Driver Google Play-de",
+  "qr_caption": "Nemese kodqa telefon kamerasyn bağyttañyz.",
+  "system_note": "Android 9 jäne odan jaña nūsqalar üşın.",
+  "video_play": "Beinenı köru",
+  "videos_other": "Demo-sapar basqa tılderde:",
+  "videos_all": "Barlyq beineler — bızdıñ [YouTube arnamyzda](channel).",
+  "features_title": "Ne ıstei alady",
+  "features": [
+    {
+      "title": "GPS taksometr",
+      "text": "Jürıp kele jatqanda soma ekranda ösıp otyrady. Qaşyqtyq, qozğalys uaqyty jäne tūru uaqyty bölek esepteledı."
+    },
+    {
+      "title": "Tapsyrystyñ bes qadamy",
+      "text": "Bos, jolauşyğa, kütu, saparda, tölem: bır ülken tüime kelesı qadamğa aparady. Köşeden alynğan jolauşyğa — öz tüimesı."
+    },
+    {
+      "title": "Öz tarifterıñız",
+      "text": "Kilometr nemese mil üşın, minut nemese sağat üşın bağalar: otyrğyzu aqysy, jolauşyğa deiıngı jol, kütu, tūraq, kerı jol. Tegın kilometrler men minuttar, QQS, köbeitkış, döñgelekteu."
+    },
+    {
+      "title": "Kartadağy zonalar",
+      "text": "Öz audanyñyzdyñ zonalaryn syzyñyz — qala, äuejai, qala mañy — ärqaisysyna öz bağasyn qoiyñyz. Kölık basqa zonağa kırgende bağa özı özgeredı."
+    },
+    {
+      "title": "Üstemeler men jeñıldıkter",
+      "text": "Bagaj, balalar oryndyğy, aqyly jol, avtotūraq, tūraqty klient: somamen nemese paiyzben, tura sapar kezınde qosylady."
+    },
+    {
+      "title": "Tübırtek, tölem jäne şaipūl",
+      "text": "Tübırtekte somanyñ neden qūralğany körınedı. Qolma-qol nemese karta — bır türtumen, şaipūl sapar qūnynan bölek esepteledı."
+    },
+    {
+      "title": "Tapsyrystar jäne kün qorytyndysy",
+      "text": "Är tapsyrysta tübırtek, kartadağy marşrut jäne naqty uaqyty bar qadamdar saqtalady. Kün qorytyndysy kartadan, qolma-qol aqşadan jäne şaipūldan qūralady."
+    },
+    {
+      "title": "Sapardan keiıngı tüzetuler",
+      "text": "Aiaqtalğan tapsyrysta tölem täsılın, şaipūldy, eskertpenı, üstemelerdı, al bır apta ışınde tariftı de özgertuge bolady: tapsyrys qaita esepteledı."
+    },
+    {
+      "title": "İnternetsız jūmys ısteidı",
+      "text": "Esep jelıge täueldı emes: tapsyrystar, tarifter men zonalar telefonda saqtalady, al öz elıñızdıñ kartasyn jüktep aluğa bolady. GPS bolmasa da, uaqyt eseptele beredı."
+    },
+    {
+      "title": "Kez kelgen elge",
+      "text": "56 tıl, kilometr nemese mil, öz valiutañyz jäne QQS. Aşyq jäne qarañğy taqyryp, tık jäne köldeneñ ekran."
+    },
+    {
+      "title": "Akkaunt — qalauyñyzşa",
+      "text": "Tırkelusız bärı telefonda qalady. Drivondo akkauntymen tarifter, zonalar, baptaular men tapsyrystar bızdıñ serverde de saqtalady — basqa telefonda kerek bolady."
+    },
+    {
+      "title": "Jarnamasyz",
+      "text": "Eşqandai jarnama da, analitika da joq, derekterdı satpaimyz. Tolyğyraq — [qūpiialylyq saiasatynda](privacy)."
+    }
+  ],
+  "footer_privacy": "Qūpiialylyq saiasaty",
+  "footer_delete": "Akkauntty joiu",
+  "trademark": "Google Play jäne Google Play logotipı — Google LLC kompaniiasynyñ tauar belgılerı.",
+  "trademark_apple": "iPhone jäne App Store — Apple Inc. kompaniiasynyñ tauar belgılerı."
+}

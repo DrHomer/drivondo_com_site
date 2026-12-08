@@ -1,0 +1,75 @@
+{
+  "name": "Polski",
+  "lang": "pl",
+  "flag": "pl",
+  "title": "Drivondo Driver — aplikacja taksometr GPS na Androida",
+  "description": "Drivondo Driver zamienia telefon z Androidem w taksometr: liczy cenę kursu na podstawie GPS, według twoich taryf i stref. Działa bez internetu, bez reklam.",
+  "og_description": "Liczy cenę każdego kursu na podstawie GPS, według taryf i stref, które ustawiasz samodzielnie.",
+  "languages_label": "Język",
+  "tagline": "Taksometr dla kierowców",
+  "lead": "Drivondo Driver zamienia telefon w taksometr. Liczy cenę każdego kursu na podstawie GPS — dystans, czas i ceny strefy, przez którą jedziesz — według taryf i stref, które ustawiasz samodzielnie.",
+  "badge_alt": "Pobierz z Google Play",
+  "appstore_note": "W przygotowaniu",
+  "appstore_label": "Wersja na iPhone’a jest w przygotowaniu",
+  "qr_alt": "Kod QR: Drivondo Driver w Google Play",
+  "qr_caption": "Albo zeskanuj kod aparatem telefonu.",
+  "system_note": "Na Androida 9 lub nowszego.",
+  "video_play": "Odtwórz film",
+  "videos_other": "Kurs demonstracyjny w innych językach:",
+  "videos_all": "Wszystkie filmy są na naszym [kanale YouTube](channel).",
+  "features_title": "Co potrafi",
+  "features": [
+    {
+      "title": "Taksometr GPS",
+      "text": "Kwota rośnie na wyświetlaczu, gdy jedziesz. Dystans, czas jazdy i czas postoju są liczone osobno."
+    },
+    {
+      "title": "Pięć kroków kursu",
+      "text": "Wolny, dojazd do klienta, oczekiwanie, w trasie, płatność: jeden duży przycisk prowadzi do następnego kroku. Pasażer z ulicy ma własny przycisk."
+    },
+    {
+      "title": "Własne taryfy",
+      "text": "Ceny za kilometr lub milę, za minutę lub godzinę: opłata za podstawienie, dojazd do klienta, oczekiwanie, postój, powrót. Bezpłatny dystans i minuty, VAT, mnożnik, zaokrąglanie."
+    },
+    {
+      "title": "Strefy na mapie",
+      "text": "Narysuj strefy swojej okolicy — miasto, lotnisko, przedmieścia — każdą z własnymi cenami. Auto wjeżdża do innej strefy, a cena zmienia się sama."
+    },
+    {
+      "title": "Dopłaty i rabaty",
+      "text": "Bagaż, fotelik dziecięcy, droga płatna, parking, stały klient: jako kwota lub procent, dodawane od razu w trakcie kursu."
+    },
+    {
+      "title": "Rachunek, płatność i napiwki",
+      "text": "Rachunek pokazuje, z czego składa się suma. Gotówka lub karta — jednym dotknięciem; napiwek jest liczony osobno od ceny kursu."
+    },
+    {
+      "title": "Kursy i suma dnia",
+      "text": "Każdy kurs zachowuje swój rachunek, trasę na mapie i kroki z dokładnym czasem. Suma dnia zlicza kartę, gotówkę i napiwki."
+    },
+    {
+      "title": "Zmiany po kursie",
+      "text": "W zakończonym kursie możesz zmienić formę płatności, napiwek, notatkę, dopłaty, a w ciągu tygodnia nawet taryfę: kurs zostanie przeliczony."
+    },
+    {
+      "title": "Działa bez internetu",
+      "text": "Cena nigdy nie zależy od sieci: kursy, taryfy i strefy są zapisane w telefonie, a mapę swojego kraju możesz pobrać. Bez GPS czas nadal jest liczony."
+    },
+    {
+      "title": "Dla każdego kraju",
+      "text": "56 języków, kilometry lub mile, twoja waluta i VAT. Motyw jasny i ciemny, ekran pionowy i poziomy."
+    },
+    {
+      "title": "Konto — tylko jeśli chcesz",
+      "text": "Bez rejestracji wszystko zostaje w telefonie. Z kontem Drivondo twoje taryfy, strefy, ustawienia i kursy są zapisywane także na naszym serwerze — gotowe na inny telefon."
+    },
+    {
+      "title": "Bez reklam",
+      "text": "Żadnych reklam, żadnej analityki, nie sprzedajemy danych. Szczegóły znajdziesz w [Polityce prywatności](privacy)."
+    }
+  ],
+  "footer_privacy": "Polityka prywatności",
+  "footer_delete": "Usuwanie konta",
+  "trademark": "Google Play i logo Google Play są znakami towarowymi firmy Google LLC.",
+  "trademark_apple": "iPhone i App Store są znakami towarowymi firmy Apple Inc."
+}

@@ -1,0 +1,77 @@
+{
+  "name": "Deutsch",
+  "lang": "de",
+  "flag": "de",
+  "title": "Drivondo Driver – Taxameter-App mit GPS für Android",
+  "description": "Drivondo Driver macht dein Android-Handy zum Taxameter und berechnet den Preis jeder Fahrt per GPS – mit deinen Tarifen und Zonen. Ohne Internet, ohne Werbung.",
+  "og_description": "Berechnet den Preis jeder Fahrt per GPS, mit Tarifen und Zonen, die du selbst einrichtest.",
+  "languages_label": "Sprache",
+  "tagline": "Das Taxameter für Fahrer",
+  "lead": "Drivondo Driver macht dein Handy zum Taxameter. Die App berechnet den Preis jeder Fahrt per GPS – Strecke, Zeit und die Preise der Zone, durch die du fährst – mit Tarifen und Zonen, die du selbst einrichtest.",
+  "badge_alt": "Jetzt bei Google Play",
+  "appstore_note": "In Entwicklung",
+  "appstore_label": "Die iPhone-Version ist in Entwicklung",
+  "qr_alt": "QR-Code: Drivondo Driver bei Google Play",
+  "qr_caption": "Oder scanne den Code mit der Handykamera.",
+  "system_note": "Für Android 9 oder neuer.",
+  "video_id": "_4eDdSaB7Kw",
+  "video_title": "Drivondo Taxameter: Eine Fahrt durch New York — Zonen, Tarife, Trinkgeld und Quittung",
+  "video_play": "Video abspielen",
+  "videos_other": "Eine Demofahrt in anderen Sprachen:",
+  "videos_all": "Alle Videos findest du auf unserem [YouTube-Kanal](channel).",
+  "features_title": "Was die App kann",
+  "features": [
+    {
+      "title": "Taxameter per GPS",
+      "text": "Der Betrag wächst auf der Anzeige, während du fährst. Strecke, Fahrzeit und Standzeit werden getrennt gezählt."
+    },
+    {
+      "title": "Fünf Schritte eines Auftrags",
+      "text": "Frei, Anfahrt, Wartezeit, Besetzt, Zahlung: Ein großer Knopf führt zum nächsten Schritt. Für Winker gibt es einen eigenen Knopf."
+    },
+    {
+      "title": "Eigene Tarife",
+      "text": "Preise pro Kilometer oder Meile und pro Minute oder Stunde: Grundgebühr, Anfahrt, Wartezeit, Standzeit, Rückfahrt. Freikilometer und Freiminuten, MwSt., Faktor, Rundung."
+    },
+    {
+      "title": "Zonen auf der Karte",
+      "text": "Zeichne die Zonen deines Gebiets – Stadt, Flughafen, Umland –, jede mit eigenen Preisen. Fährt das Auto in eine andere Zone, wechselt der Preis von selbst."
+    },
+    {
+      "title": "Zuschläge und Rabatte",
+      "text": "Gepäck, Kindersitz, Maut, Parkgebühr, Stammkunde: als Betrag oder in Prozent, direkt während der Fahrt."
+    },
+    {
+      "title": "Quittung, Zahlung und Trinkgeld",
+      "text": "Die Quittung zeigt, woraus sich die Summe zusammensetzt. Bar oder Karte mit einem Tipp; das Trinkgeld wird getrennt von der Fahrt gezählt."
+    },
+    {
+      "title": "Aufträge und Tagessumme",
+      "text": "Jeder Auftrag behält seine Quittung, seine Route auf der Karte und seine Schritte mit genauer Uhrzeit. Die Tagessumme addiert Karte, Bar und Trinkgeld."
+    },
+    {
+      "title": "Änderungen nach der Fahrt",
+      "text": "In einem abgeschlossenen Auftrag kannst du Zahlungsart, Trinkgeld, Notiz, Zuschläge und innerhalb einer Woche sogar den Tarif ändern: Der Auftrag wird neu berechnet."
+    },
+    {
+      "title": "Funktioniert ohne Internet",
+      "text": "Die Berechnung hängt nicht vom Netz ab: Aufträge, Tarife und Zonen liegen auf deinem Handy, und die Karte deines Landes lässt sich herunterladen. Ohne GPS läuft die Zeit trotzdem weiter."
+    },
+    {
+      "title": "Für jedes Land",
+      "text": "56 Sprachen, Kilometer oder Meilen, deine Währung und MwSt. Helles und dunkles Design, Hoch- und Querformat."
+    },
+    {
+      "title": "Konto nur, wenn du willst",
+      "text": "Ohne Registrierung bleibt alles auf deinem Handy. Mit einem Drivondo-Konto werden deine Tarife, Zonen, Einstellungen und Aufträge zusätzlich auf unserem Server gespeichert – bereit für ein anderes Handy."
+    },
+    {
+      "title": "Keine Werbung",
+      "text": "Keine Werbung, keine Analyse-Tools, und wir verkaufen keine Daten. Einzelheiten stehen in der [Datenschutzerklärung](privacy)."
+    }
+  ],
+  "footer_privacy": "Datenschutzerklärung",
+  "footer_delete": "Konto löschen",
+  "trademark": "Google Play und das Google Play-Logo sind Marken von Google LLC.",
+  "trademark_apple": "iPhone und App Store sind Marken von Apple Inc."
+}

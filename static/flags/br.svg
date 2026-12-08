@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20">
+  <!-- The flag of Brazil, without the stars and the motto, drawn for 21 x 14 px. -->
+  <clipPath id="c"><circle cx="15" cy="10" r="5"/></clipPath>
+  <path fill="#009C3B" d="M0,0h30v20h-30z"/>
+  <path fill="#FFDF00" d="M2.55,10L15,2.43L27.45,10L15,17.57z"/>
+  <circle fill="#002776" cx="15" cy="10" r="5"/>
+  <circle fill="none" stroke="#fff" stroke-width="0.8" clip-path="url(#c)" cx="12.14" cy="20" r="11.79"/>
+</svg>

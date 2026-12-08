@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20">
+  <!-- The flag of Kazakhstan, drawn for 21 x 14 px: the sun, the eagle under
+       it as its wings, the ornament at the hoist as a dashed line. -->
+  <path fill="#00AFCA" d="M0,0h30v20h-30z"/>
+  <circle fill="#FEC50C" cx="16" cy="8" r="3"/>
+  <path fill="#FEC50C" d="M9.6,10.4q6.4,5.4 12.8,0q-6.4,2.6 -12.8,0z"/>
+  <path stroke="#FEC50C" stroke-width="1.6" stroke-dasharray="1.8 0.9" d="M2.6,1.1v18"/>
+</svg>

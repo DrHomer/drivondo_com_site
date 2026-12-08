@@ -1,0 +1,77 @@
+{
+  "name": "Türkçe",
+  "lang": "tr",
+  "flag": "tr",
+  "title": "Drivondo Driver — Android için GPS taksimetre uygulaması",
+  "description": "Drivondo Driver Android telefonunuzu taksimetreye dönüştürür: yolculuk ücretini GPS ile, tarife ve bölgelerinize göre hesaplar. İnternetsiz çalışır, reklam yok.",
+  "og_description": "Her yolculuğun ücretini GPS ile, kendi ayarladığınız tarifelere ve bölgelere göre hesaplar.",
+  "languages_label": "Dil",
+  "tagline": "Sürücüler için taksimetre",
+  "lead": "Drivondo Driver telefonunuzu taksimetreye dönüştürür. Her yolculuğun ücretini GPS ile — mesafeye, süreye ve içinden geçtiğiniz bölgenin fiyatlarına göre — kendi ayarladığınız tarifeler ve bölgelerle hesaplar.",
+  "badge_alt": "Google Play’den indirin",
+  "appstore_note": "Geliştiriliyor",
+  "appstore_label": "iPhone sürümü geliştiriliyor",
+  "qr_alt": "QR kodu: Google Play’de Drivondo Driver",
+  "qr_caption": "Ya da kodu telefonunuzun kamerasıyla okutun.",
+  "system_note": "Android 9 ve üzeri için.",
+  "video_id": "_1QD5ChMwyw",
+  "video_title": "Drivondo Taksimetre: New York'ta bir yolculuk — bölgeler, tarifeler, bahşiş ve fiş",
+  "video_play": "Videoyu oynat",
+  "videos_other": "Diğer dillerde örnek yolculuk:",
+  "videos_all": "Tüm videolar [YouTube kanalımızda](channel).",
+  "features_title": "Neler yapar",
+  "features": [
+    {
+      "title": "GPS ile taksimetre",
+      "text": "Siz sürerken tutar ekranda artar. Mesafe, hareket süresi ve duruş süresi ayrı ayrı sayılır."
+    },
+    {
+      "title": "Yolculuğun beş adımı",
+      "text": "Müsait, yolcuya gidiş, bekleme, yolculukta, ödeme: büyük bir düğme sizi sonraki adıma götürür. Yoldan alınan yolcu için ayrı bir düğme vardır."
+    },
+    {
+      "title": "Kendi tarifeleriniz",
+      "text": "Kilometre veya mil başına, dakika veya saat başına fiyatlar: açılış ücreti, yolcuya gidiş, bekleme, duruş, dönüş. Ücretsiz mesafe ve dakikalar, KDV, çarpan, yuvarlama."
+    },
+    {
+      "title": "Haritada bölgeler",
+      "text": "Çalıştığınız yerin bölgelerini çizin — şehir, havalimanı, banliyö — her birinin kendi fiyatları olsun. Araç başka bir bölgeye girince fiyat kendiliğinden değişir."
+    },
+    {
+      "title": "Ek ücretler ve indirimler",
+      "text": "Bagaj, çocuk koltuğu, ücretli yol, otopark, düzenli müşteri: tutar veya yüzde olarak, doğrudan yolculuk sırasında."
+    },
+    {
+      "title": "Fiş, ödeme ve bahşiş",
+      "text": "Fiş, toplamın nelerden oluştuğunu gösterir. Nakit veya kart tek dokunuşla; bahşiş yolculuk ücretinden ayrı sayılır."
+    },
+    {
+      "title": "Yolculuklar ve günün toplamı",
+      "text": "Her yolculuk fişini, haritadaki rotasını ve adımlarını tam saatleriyle saklar. Günün toplamı kart, nakit ve bahşişlerden oluşur."
+    },
+    {
+      "title": "Yolculuktan sonra değişiklik",
+      "text": "Tamamlanmış bir yolculukta ödeme yöntemini, bahşişi, notu, ek ücretleri ve bir hafta içinde tarifeyi bile değiştirebilirsiniz: yolculuk yeniden hesaplanır."
+    },
+    {
+      "title": "İnternet olmadan çalışır",
+      "text": "Hesaplama ağa bağlı değildir: yolculuklar, tarifeler ve bölgeler telefonunuzda saklanır, ülkenizin haritası da indirilebilir. GPS olmasa da süre sayılmaya devam eder."
+    },
+    {
+      "title": "Her ülke için",
+      "text": "56 dil, kilometre veya mil, kendi para biriminiz ve KDV. Açık ve koyu tema, dikey ve yatay ekran."
+    },
+    {
+      "title": "Hesap yalnızca isterseniz",
+      "text": "Kaydolmadan her şey telefonunuzda kalır. Drivondo hesabıyla tarifeleriniz, bölgeleriniz, ayarlarınız ve yolculuklarınız sunucumuza da kaydedilir; başka bir telefonda kullanıma hazır olur."
+    },
+    {
+      "title": "Reklam yok",
+      "text": "Reklam yok, analiz araçları yok, verileri de satmıyoruz. Ayrıntılar [Gizlilik Politikası’nda](privacy)."
+    }
+  ],
+  "footer_privacy": "Gizlilik Politikası",
+  "footer_delete": "Hesabı silme",
+  "trademark": "Google Play ve Google Play logosu, Google LLC’nin ticari markalarıdır.",
+  "trademark_apple": "iPhone ve App Store, Apple Inc.’in ticari markalarıdır."
+}

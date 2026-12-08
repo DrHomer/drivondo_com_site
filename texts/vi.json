@@ -1,0 +1,77 @@
+{
+  "name": "Tiếng Việt",
+  "lang": "vi",
+  "flag": "vn",
+  "title": "Drivondo Driver — đồng hồ tính tiền taxi GPS cho Android",
+  "description": "Drivondo Driver biến điện thoại Android thành đồng hồ tính tiền taxi: tính cước bằng GPS, theo bảng giá và vùng của bạn. Không cần internet, không quảng cáo.",
+  "og_description": "Tính cước mỗi chuyến đi bằng GPS, theo bảng giá và vùng do chính bạn thiết lập.",
+  "languages_label": "Ngôn ngữ",
+  "tagline": "Đồng hồ tính tiền cho tài xế",
+  "lead": "Drivondo Driver biến điện thoại của bạn thành đồng hồ tính tiền. Ứng dụng tính cước mỗi chuyến đi bằng GPS — quãng đường, thời gian và giá của vùng bạn đang chạy qua — theo bảng giá và vùng do chính bạn thiết lập.",
+  "badge_alt": "Tải trên Google Play",
+  "appstore_note": "Đang phát triển",
+  "appstore_label": "Phiên bản iPhone đang được phát triển",
+  "qr_alt": "Mã QR: Drivondo Driver trên Google Play",
+  "qr_caption": "Hoặc quét mã bằng camera điện thoại.",
+  "system_note": "Dành cho Android 9 trở lên.",
+  "video_id": "_nEDeO3QnQs",
+  "video_title": "Đồng hồ tính tiền Drivondo: một cuốc xe ở New York — khu vực, giá cước, tiền boa và hóa đơn",
+  "video_play": "Phát video",
+  "videos_other": "Chuyến đi mẫu bằng các ngôn ngữ khác:",
+  "videos_all": "Tất cả video đều có trên [kênh YouTube](channel) của chúng tôi.",
+  "features_title": "Ứng dụng làm được gì",
+  "features": [
+    {
+      "title": "Đồng hồ tính tiền bằng GPS",
+      "text": "Số tiền tăng dần trên màn hình khi bạn lái xe. Quãng đường, thời gian di chuyển và thời gian dừng xe được tính riêng."
+    },
+    {
+      "title": "Năm bước của một chuyến",
+      "text": "Sẵn sàng, đi đón khách, chờ khách, chở khách, thanh toán: một nút lớn đưa bạn sang bước tiếp theo. Khách đón dọc đường có nút riêng."
+    },
+    {
+      "title": "Bảng giá của riêng bạn",
+      "text": "Giá theo kilômét hoặc dặm, theo phút hoặc giờ: giá mở cửa, đi đón khách, chờ khách, dừng xe, chiều về. Quãng đường và số phút miễn phí, VAT, hệ số, làm tròn."
+    },
+    {
+      "title": "Các vùng trên bản đồ",
+      "text": "Vẽ các vùng trong khu vực của bạn — thành phố, sân bay, ngoại ô — mỗi vùng có giá riêng. Xe sang vùng khác là giá tự đổi theo."
+    },
+    {
+      "title": "Phụ phí và giảm giá",
+      "text": "Hành lý, ghế trẻ em, phí cầu đường, phí đỗ xe, khách quen: theo số tiền hoặc phần trăm, thêm ngay trong chuyến."
+    },
+    {
+      "title": "Hóa đơn, thanh toán và tiền tip",
+      "text": "Hóa đơn cho thấy tổng tiền gồm những khoản nào. Tiền mặt hoặc thẻ chỉ bằng một chạm; tiền tip được tính riêng với cước."
+    },
+    {
+      "title": "Chuyến đi và tổng trong ngày",
+      "text": "Mỗi chuyến lưu hóa đơn, lộ trình trên bản đồ và các bước kèm thời gian chính xác. Tổng trong ngày cộng thẻ, tiền mặt và tiền tip."
+    },
+    {
+      "title": "Sửa sau chuyến đi",
+      "text": "Với chuyến đã hoàn thành, bạn có thể đổi cách thanh toán, tiền tip, ghi chú, phụ phí và, trong vòng một tuần, cả bảng giá: chuyến sẽ được tính lại."
+    },
+    {
+      "title": "Hoạt động không cần internet",
+      "text": "Việc tính cước không phụ thuộc vào mạng: chuyến đi, bảng giá và vùng được lưu trên điện thoại, và có thể tải bản đồ nước bạn về máy. Không có GPS, thời gian vẫn được tính."
+    },
+    {
+      "title": "Cho mọi quốc gia",
+      "text": "56 ngôn ngữ, kilômét hoặc dặm, tiền tệ của bạn và VAT. Giao diện sáng và tối, màn hình dọc và ngang."
+    },
+    {
+      "title": "Tài khoản chỉ khi bạn muốn",
+      "text": "Không cần đăng ký, mọi thứ nằm trên điện thoại của bạn. Với tài khoản Drivondo, bảng giá, vùng, cài đặt và chuyến đi của bạn còn được lưu trên máy chủ của chúng tôi, sẵn sàng cho điện thoại khác."
+    },
+    {
+      "title": "Không quảng cáo",
+      "text": "Không quảng cáo, không công cụ phân tích, và chúng tôi không bán dữ liệu. Chi tiết có trong [Chính sách quyền riêng tư](privacy)."
+    }
+  ],
+  "footer_privacy": "Chính sách quyền riêng tư",
+  "footer_delete": "Xóa tài khoản",
+  "trademark": "Google Play và biểu trưng Google Play là các nhãn hiệu của Google LLC.",
+  "trademark_apple": "iPhone và App Store là các nhãn hiệu của Apple Inc."
+}

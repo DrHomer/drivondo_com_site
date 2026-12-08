@@ -1,0 +1,77 @@
+{
+  "name": "Bahasa Indonesia",
+  "lang": "id",
+  "flag": "id",
+  "title": "Drivondo Driver — aplikasi argometer GPS untuk Android",
+  "description": "Drivondo Driver mengubah ponsel Android menjadi argometer taksi: ongkos perjalanan dihitung dengan GPS, sesuai tarif dan zona Anda. Tanpa internet, tanpa iklan.",
+  "og_description": "Menghitung ongkos setiap perjalanan dengan GPS, dengan tarif dan zona yang Anda atur sendiri.",
+  "languages_label": "Bahasa",
+  "tagline": "Argometer untuk pengemudi",
+  "lead": "Drivondo Driver mengubah ponsel Anda menjadi argometer. Aplikasi ini menghitung ongkos setiap perjalanan dengan GPS — jarak, waktu, dan harga zona yang Anda lewati — dengan tarif dan zona yang Anda atur sendiri.",
+  "badge_alt": "Dapatkan di Google Play",
+  "appstore_note": "Dalam pengembangan",
+  "appstore_label": "Versi iPhone sedang dikembangkan",
+  "qr_alt": "Kode QR: Drivondo Driver di Google Play",
+  "qr_caption": "Atau pindai kode dengan kamera ponsel Anda.",
+  "system_note": "Untuk Android 9 atau yang lebih baru.",
+  "video_id": "2kpkPjWesBs",
+  "video_title": "Argometer Drivondo: satu perjalanan di New York — zona, tarif, tip, dan struk",
+  "video_play": "Putar video",
+  "videos_other": "Perjalanan demo dalam bahasa lain:",
+  "videos_all": "Semua video ada di [kanal YouTube](channel) kami.",
+  "features_title": "Yang bisa dilakukan",
+  "features": [
+    {
+      "title": "Argometer dengan GPS",
+      "text": "Ongkos bertambah di layar selama Anda mengemudi. Jarak, waktu berjalan, dan waktu berhenti dihitung terpisah."
+    },
+    {
+      "title": "Lima langkah order",
+      "text": "Siap, menjemput, menunggu, mengantar, pembayaran: satu tombol besar membawa ke langkah berikutnya. Penumpang jalanan punya tombol sendiri."
+    },
+    {
+      "title": "Tarif Anda sendiri",
+      "text": "Harga per kilometer atau mil dan per menit atau jam: buka pintu, penjemputan, menunggu, berhenti, arah balik. Jarak dan menit gratis, PPN, pengali, pembulatan."
+    },
+    {
+      "title": "Zona di peta",
+      "text": "Gambar zona wilayah Anda — kota, bandara, pinggiran — masing-masing dengan harganya sendiri. Mobil masuk ke zona lain, harga berubah dengan sendirinya."
+    },
+    {
+      "title": "Biaya tambahan dan diskon",
+      "text": "Bagasi, kursi anak, jalan tol, parkir, pelanggan tetap: berupa nominal atau persen, langsung selama perjalanan."
+    },
+    {
+      "title": "Struk, pembayaran, dan tip",
+      "text": "Struk menunjukkan rincian totalnya. Tunai atau nontunai dengan satu ketukan; tip dihitung terpisah dari ongkos."
+    },
+    {
+      "title": "Order dan total harian",
+      "text": "Setiap order menyimpan struk, rute di peta, dan langkah-langkahnya beserta waktu tepatnya. Total harian menjumlahkan nontunai, tunai, dan tip."
+    },
+    {
+      "title": "Perubahan setelah perjalanan",
+      "text": "Pada order yang sudah selesai, Anda bisa mengubah cara pembayaran, tip, catatan, biaya tambahan, dan dalam seminggu bahkan tarifnya: order dihitung ulang."
+    },
+    {
+      "title": "Berfungsi tanpa internet",
+      "text": "Perhitungan tidak bergantung pada jaringan: order, tarif, dan zona tersimpan di ponsel Anda, dan peta negara Anda bisa diunduh. Tanpa GPS, waktu tetap dihitung."
+    },
+    {
+      "title": "Untuk negara mana pun",
+      "text": "56 bahasa, kilometer atau mil, mata uang Anda, dan PPN. Tema terang dan gelap, layar tegak dan mendatar."
+    },
+    {
+      "title": "Akun hanya jika Anda mau",
+      "text": "Tanpa mendaftar, semuanya tetap di ponsel Anda. Dengan akun Drivondo, tarif, zona, pengaturan, dan order Anda juga disimpan di server kami, siap untuk ponsel lain."
+    },
+    {
+      "title": "Tanpa iklan",
+      "text": "Tanpa iklan, tanpa analitik, dan kami tidak menjual data. Rinciannya ada di [Kebijakan Privasi](privacy)."
+    }
+  ],
+  "footer_privacy": "Kebijakan Privasi",
+  "footer_delete": "Hapus akun",
+  "trademark": "Google Play dan logo Google Play adalah merek dagang Google LLC.",
+  "trademark_apple": "iPhone dan App Store adalah merek dagang Apple Inc."
+}

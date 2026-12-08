@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20">
+  <!-- The flag of Turkey, drawn for 21 x 14 px. -->
+  <path fill="#E30A17" d="M0,0h30v20h-30z"/>
+  <circle fill="#fff" cx="10" cy="10" r="5"/>
+  <circle fill="#E30A17" cx="11.25" cy="10" r="4"/>
+  <path fill="#fff" d="M13.92,10L15.65,9.44L15.65,7.62L16.72,9.09L18.44,8.53L17.37,10L18.44,11.47L16.72,10.91L15.65,12.38L15.65,10.56z"/>
+</svg>

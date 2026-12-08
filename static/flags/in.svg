@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20">
+  <!-- The flag of India, drawn for 21 x 14 px. -->
+  <path fill="#FF9933" d="M0,0h30v6.67h-30z"/>
+  <path fill="#fff" d="M0,6.67h30v6.66h-30z"/>
+  <path fill="#138808" d="M0,13.33h30v6.67h-30z"/>
+  <circle fill="none" stroke="#000080" stroke-width="0.5" cx="15" cy="10" r="2.4"/>
+  <path stroke="#000080" stroke-width="0.25" d="M12.6,10L17.4,10M12.68,9.38L17.32,10.62M12.92,8.8L17.08,11.2M13.3,8.3L16.7,11.7M13.8,7.92L16.2,12.08M14.38,7.68L15.62,12.32M15,7.6L15,12.4M15.62,7.68L14.38,12.32M16.2,7.92L13.8,12.08M16.7,8.3L13.3,11.7M17.08,8.8L12.92,11.2M17.32,9.38L12.68,10.62"/>
+</svg>

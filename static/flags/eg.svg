@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20">
+  <!-- The flag of Egypt, drawn for 21 x 14 px: at that size the eagle is a
+       golden mark in the middle. -->
+  <path fill="#CE1126" d="M0,0h30v7h-30z"/>
+  <path fill="#fff" d="M0,6.67h30v6.66h-30z"/>
+  <path fill="#000" d="M0,13.33h30v6.67h-30z"/>
+  <path fill="#C09300" d="M15,7.7l0.7,0.9h1.3v2.2l-0.9,0.5v1h-2.2v-1l-0.9,-0.5v-2.2h1.3z"/>
+</svg>

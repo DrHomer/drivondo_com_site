@@ -1,0 +1,77 @@
+{
+  "name": "Español",
+  "lang": "es",
+  "flag": "es",
+  "title": "Drivondo Driver — app de taxímetro GPS para Android",
+  "description": "Drivondo Driver convierte su teléfono Android en taxímetro: calcula el precio del viaje por GPS, con sus tarifas y zonas. Funciona sin internet, sin anuncios.",
+  "og_description": "Calcula el precio de cada viaje por GPS, con las tarifas y zonas que usted mismo configura.",
+  "languages_label": "Idioma",
+  "tagline": "El taxímetro para conductores",
+  "lead": "Drivondo Driver convierte su teléfono en un taxímetro. Calcula el precio de cada viaje por GPS —la distancia, el tiempo y los precios de la zona por la que circula— con las tarifas y zonas que usted mismo configura.",
+  "badge_alt": "Descargar en Google Play",
+  "appstore_note": "En desarrollo",
+  "appstore_label": "La versión para iPhone está en desarrollo",
+  "qr_alt": "Código QR: Drivondo Driver en Google Play",
+  "qr_caption": "O escanee el código con la cámara de su teléfono.",
+  "system_note": "Para Android 9 o posterior.",
+  "video_id": "V2icpccnJaE",
+  "video_title": "Taxímetro Drivondo: una carrera por Nueva York — zonas, tarifas, propinas y recibo",
+  "video_play": "Ver el video",
+  "videos_other": "Un viaje de demostración en otros idiomas:",
+  "videos_all": "Todos los videos están en nuestro [canal de YouTube](channel).",
+  "features_title": "Qué hace",
+  "features": [
+    {
+      "title": "Taxímetro por GPS",
+      "text": "El importe crece en la pantalla mientras conduce. La distancia, el tiempo en movimiento y el tiempo detenido se cuentan por separado."
+    },
+    {
+      "title": "Cinco pasos del viaje",
+      "text": "Libre, hacia el pasajero, espera, en viaje, pago: un botón grande lleva al paso siguiente. El pasajero de la calle tiene su propio botón."
+    },
+    {
+      "title": "Sus propias tarifas",
+      "text": "Precios por kilómetro o milla y por minuto u hora: banderazo, trayecto hasta el pasajero, espera, tiempo detenido, regreso. Distancia y minutos gratis, IVA, multiplicador, redondeo."
+    },
+    {
+      "title": "Zonas en el mapa",
+      "text": "Dibuje las zonas de su área —la ciudad, el aeropuerto, las afueras—, cada una con sus precios. El vehículo entra en otra zona y el precio cambia solo."
+    },
+    {
+      "title": "Recargos y descuentos",
+      "text": "Equipaje, silla infantil, peaje, estacionamiento, cliente frecuente: como monto o porcentaje, directamente durante el viaje."
+    },
+    {
+      "title": "Recibo, pago y propina",
+      "text": "El recibo muestra de qué se compone el total. Efectivo o tarjeta con un toque; la propina se cuenta aparte del viaje."
+    },
+    {
+      "title": "Viajes y total del día",
+      "text": "Cada viaje guarda su recibo, su ruta en el mapa y sus pasos con la hora exacta. El total del día suma tarjeta, efectivo y propinas."
+    },
+    {
+      "title": "Cambios después del viaje",
+      "text": "En un viaje terminado puede cambiar la forma de pago, la propina, la nota, los recargos y, durante una semana, incluso la tarifa: el viaje se recalcula."
+    },
+    {
+      "title": "Funciona sin internet",
+      "text": "El cálculo no depende de la red: los viajes, las tarifas y las zonas se guardan en su teléfono, y el mapa de su país se puede descargar. Sin GPS, el tiempo se sigue contando."
+    },
+    {
+      "title": "Para cualquier país",
+      "text": "56 idiomas, kilómetros o millas, su moneda y el IVA. Tema claro y oscuro, pantalla vertical y horizontal."
+    },
+    {
+      "title": "La cuenta es opcional",
+      "text": "Sin registrarse, todo queda en su teléfono. Con una cuenta de Drivondo, sus tarifas, zonas, configuración y viajes se guardan también en nuestro servidor, listos para otro teléfono."
+    },
+    {
+      "title": "Sin anuncios",
+      "text": "Sin anuncios ni analítica, y no vendemos datos. Los detalles están en la [Política de privacidad](privacy)."
+    }
+  ],
+  "footer_privacy": "Política de privacidad",
+  "footer_delete": "Eliminar la cuenta",
+  "trademark": "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+  "trademark_apple": "iPhone y App Store son marcas comerciales de Apple Inc."
+}

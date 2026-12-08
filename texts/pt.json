@@ -1,0 +1,75 @@
+{
+  "name": "Português",
+  "lang": "pt-BR",
+  "flag": "br",
+  "title": "Drivondo Driver — app de taxímetro GPS para Android",
+  "description": "O Drivondo Driver transforma seu celular Android em taxímetro: calcula o valor da corrida por GPS, com suas tarifas e zonas. Funciona sem internet, sem anúncios.",
+  "og_description": "Calcula o valor de cada corrida por GPS, com as tarifas e zonas que você mesmo configura.",
+  "languages_label": "Idioma",
+  "tagline": "O taxímetro para motoristas",
+  "lead": "O Drivondo Driver transforma seu celular em um taxímetro. Ele calcula o valor de cada corrida por GPS — a distância, o tempo e os preços da zona por onde você passa — com as tarifas e zonas que você mesmo configura.",
+  "badge_alt": "Disponível no Google Play",
+  "appstore_note": "Em desenvolvimento",
+  "appstore_label": "A versão para iPhone está em desenvolvimento",
+  "qr_alt": "Código QR: Drivondo Driver no Google Play",
+  "qr_caption": "Ou aponte a câmera do celular para o código.",
+  "system_note": "Para Android 9 ou superior.",
+  "video_play": "Assistir ao vídeo",
+  "videos_other": "Uma corrida de demonstração em outros idiomas:",
+  "videos_all": "Todos os vídeos estão no nosso [canal do YouTube](channel).",
+  "features_title": "O que ele faz",
+  "features": [
+    {
+      "title": "Taxímetro por GPS",
+      "text": "O valor cresce no visor enquanto você dirige. A distância, o tempo em movimento e o tempo parado são contados separadamente."
+    },
+    {
+      "title": "Cinco etapas da corrida",
+      "text": "Livre, a caminho, espera, em viagem, pagamento: um botão grande leva à próxima etapa. O passageiro pego na rua tem um botão próprio."
+    },
+    {
+      "title": "Suas próprias tarifas",
+      "text": "Preços por quilômetro ou milha e por minuto ou hora: bandeirada, deslocamento até o passageiro, espera, tempo parado, retorno. Distância e minutos grátis, IVA, multiplicador, arredondamento."
+    },
+    {
+      "title": "Zonas no mapa",
+      "text": "Desenhe as zonas da sua região — a cidade, o aeroporto, os arredores —, cada uma com seus preços. O carro entra em outra zona e o preço muda sozinho."
+    },
+    {
+      "title": "Acréscimos e descontos",
+      "text": "Bagagem, cadeirinha infantil, pedágio, estacionamento, cliente frequente: em valor ou em porcentagem, direto durante a corrida."
+    },
+    {
+      "title": "Recibo, pagamento e gorjeta",
+      "text": "O recibo mostra do que o total é composto. Dinheiro ou cartão com um toque; a gorjeta é contada à parte da corrida."
+    },
+    {
+      "title": "Corridas e total do dia",
+      "text": "Cada corrida guarda seu recibo, seu trajeto no mapa e suas etapas com o horário exato. O total do dia soma cartão, dinheiro e gorjetas."
+    },
+    {
+      "title": "Alterações depois da corrida",
+      "text": "Em uma corrida concluída, você pode alterar a forma de pagamento, a gorjeta, a observação, os acréscimos e, durante uma semana, até a tarifa: a corrida é recalculada."
+    },
+    {
+      "title": "Funciona sem internet",
+      "text": "O cálculo não depende da rede: corridas, tarifas e zonas ficam no seu celular, e o mapa do seu país pode ser baixado. Sem GPS, o tempo continua sendo contado."
+    },
+    {
+      "title": "Para qualquer país",
+      "text": "56 idiomas, quilômetros ou milhas, sua moeda e o IVA. Tema claro e escuro, tela na vertical e na horizontal."
+    },
+    {
+      "title": "Conta só se você quiser",
+      "text": "Sem cadastro, tudo fica no seu celular. Com uma conta Drivondo, suas tarifas, zonas, configurações e corridas também são salvas no nosso servidor, prontas para outro celular."
+    },
+    {
+      "title": "Sem anúncios",
+      "text": "Sem anúncios, sem análise de uso, e não vendemos dados. Os detalhes estão na [Política de Privacidade](privacy)."
+    }
+  ],
+  "footer_privacy": "Política de Privacidade",
+  "footer_delete": "Excluir a conta",
+  "trademark": "Google Play e o logotipo do Google Play são marcas registradas da Google LLC.",
+  "trademark_apple": "iPhone e App Store são marcas comerciais da Apple Inc."
+}

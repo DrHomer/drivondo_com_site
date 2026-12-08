@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script data-languages="{{codes}}">
+{{lang_script}}</script>
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="{{url}}">
+{{alternates}}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Drivondo">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{og_description}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="{{site}}/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="{{root}}logo-120.png">
+<link rel="icon" type="image/svg+xml" href="{{root}}logo.svg">
+<link rel="apple-touch-icon" href="{{root}}logo-120.png">
+<link rel="stylesheet" href="{{root}}style.css">
+<script src="{{root}}video.js" defer></script>
+<script type="application/ld+json">{{structured_data}}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="{{root}}logo.svg" alt="" width="36" height="36">Drivondo</a>
+    <details class="langs">
+      <summary aria-label="{{languages_label}}: {{name}}"><span class="lang">{{flag_image}}{{name}}</span></summary>
+      <ul>
+{{language_links}}
+      </ul>
+    </details>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Drivondo Driver <span class="tagline">{{tagline}}</span></h1>
+      <p class="lead">{{lead}}</p>
+
+      <div class="get">
+        <div class="stores">
+          <a class="badge" href="{{play}}"><img src="{{root}}google-play-badge-{{code}}.png" alt="{{badge_alt}}" width="{{badge_width}}" height="56"></a>
+          <span class="soon" title="{{appstore_label}}"><small>{{appstore_note}}</small><b>App Store</b></span>
+        </div>
+        <figure class="qr">
+          <img src="{{root}}qr-google-play.svg" alt="{{qr_alt}}" width="124" height="124">
+          <figcaption>{{qr_caption}}</figcaption>
+        </figure>
+      </div>
+      <p class="sys">{{system_note}}</p>
+    </section>
+
+    <a class="video" href="https://www.youtube.com/watch?v={{video_id}}" data-video="{{video_id}}" data-title="{{video_title}}" aria-label="{{video_play}}: {{video_title}}">
+      <img src="{{root}}video-{{video_code}}.jpg" alt="{{video_title}}" width="1280" height="720" decoding="async">
+      <span class="play" aria-hidden="true"></span>
+    </a>
+    <p class="more">{{videos_other}}
+{{video_links}}
+      {{videos_all}}</p>
+
+    <section>
+      <h2>{{features_title}}</h2>
+      <ul class="features">
+{{features}}
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <nav>
+      <a href="{{privacy}}"{{policy_language}}>{{footer_privacy}}</a>
+      <a href="{{delete}}"{{policy_language}}>{{footer_delete}}</a>
+      <a href="{{channel}}">YouTube</a>
+      <a href="mailto:{{email}}">{{email}}</a>
+    </nav>
+    <p>© 2026 Drivondo</p>
+    <p><span>{{trademark}}</span> <span>{{trademark_apple}}</span></p>
+  </footer>
+</div>
+</body>
+</html>
