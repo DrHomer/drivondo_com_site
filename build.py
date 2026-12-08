@@ -59,6 +59,8 @@ PLAY = ("https://play.google.com/store/apps/details?id=com.drivondo.driver"
         "&referrer=utm_source%3Ddrivondo_com_badge")
 
 BADGE_HEIGHT = 56   # px, as style.css shows it
+# A link that leaves the site opens in a new tab; page.html writes the same.
+NEW_TAB = ' target="_blank" rel="noopener"'
 VIDEO_KEYS = {"video_id", "video_title"}    # both or neither
 OPTIONAL = VIDEO_KEYS | {"flag", "dir"}
 
@@ -72,7 +74,7 @@ def text(value):
     def link(match):
         if match.group(2) not in LINKS:
             fail(f"a text links to ({match.group(2)}), LINKS has no such name: {value!r}")
-        return f'<a href="{LINKS[match.group(2)]}">{match.group(1)}</a>'
+        return f'<a href="{LINKS[match.group(2)]}"{NEW_TAB}>{match.group(1)}</a>'
     return re.sub(r"\[([^\]]+)\]\((\w+)\)", link, html.escape(value, quote=True))
 
 
@@ -211,7 +213,7 @@ def page(code, texts, codes, icons, template, shared):
 
     video_links = [
         f'      <a href="https://www.youtube.com/watch?v={texts[other]["video_id"]}" '
-        f'lang="{texts[other]["lang"]}" hreflang="{other}">{html.escape(texts[other]["name"])}</a>'
+        f'lang="{texts[other]["lang"]}" hreflang="{other}"{NEW_TAB}>{html.escape(texts[other]["name"])}</a>'
         for other in codes if "video_id" in texts[other] and other != video_code]
 
     features = [

@@ -56,7 +56,7 @@
       <p class="sys">{{system_note}}</p>
     </section>
 
-    <a class="video" href="https://www.youtube.com/watch?v={{video_id}}" data-video="{{video_id}}" data-title="{{video_title}}" aria-label="{{video_play}}: {{video_title}}">
+    <a class="video" href="https://www.youtube.com/watch?v={{video_id}}" data-video="{{video_id}}" data-title="{{video_title}}" aria-label="{{video_play}}: {{video_title}}" target="_blank" rel="noopener">
       <img src="{{root}}video-{{video_code}}.jpg" alt="{{video_title}}" width="1280" height="720" decoding="async">
       <span class="play" aria-hidden="true"></span>
     </a>
@@ -74,9 +74,9 @@
 
   <footer>
     <nav>
-      <a href="{{privacy}}"{{policy_language}}>{{footer_privacy}}</a>
-      <a href="{{delete}}"{{policy_language}}>{{footer_delete}}</a>
-      <a href="{{channel}}">YouTube</a>
+      <a href="{{privacy}}"{{policy_language}} target="_blank" rel="noopener">{{footer_privacy}}</a>
+      <a href="{{delete}}"{{policy_language}} target="_blank" rel="noopener">{{footer_delete}}</a>
+      <a href="{{channel}}" target="_blank" rel="noopener">YouTube</a>
       <a href="mailto:{{email}}">{{email}}</a>
     </nav>
     <p>© 2026 Drivondo</p>
