@@ -1,0 +1,11 @@
+// How Cloudflare serves the site. Its build runs build.py, which makes the
+// folder public/; the files of that folder are the site, and 404.html
+// answers an address that is not there.
+{
+  "name": "drivondo-com-site",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}

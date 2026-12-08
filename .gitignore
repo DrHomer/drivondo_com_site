@@ -1,5 +1,8 @@
 # The site itself: build.py makes it anew at every run.
 /public/
 
+# Left by Cloudflare's tool when it is run here.
+.wrangler/
+
 .DS_Store
 __pycache__/
