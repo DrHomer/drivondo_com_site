@@ -61,11 +61,11 @@
     },
     {
       "title": "Konto — tylko jeśli chcesz",
-      "text": "Bez rejestracji wszystko zostaje w telefonie. Z kontem Drivondo twoje taryfy, strefy, ustawienia i kursy są zapisywane także na naszym serwerze — gotowe na inny telefon."
+      "text": "Bez rejestracji twoje kursy, taryfy i strefy zostają tylko w telefonie. Z kontem Drivondo twoje taryfy, strefy, ustawienia i kursy są zapisywane także na naszym serwerze — gotowe na inny telefon."
     },
     {
       "title": "Bez reklam",
-      "text": "Żadnych reklam, żadnej analityki, nie sprzedajemy danych. Szczegóły znajdziesz w [Polityce prywatności](privacy)."
+      "text": "Żadnych reklam ani identyfikatora reklamowego, nie sprzedajemy danych. Aby wiedzieć, co ulepszyć, aplikacja wysyła statystyki użycia do Google Analytics — nigdy twojego imienia, e-maila ani lokalizacji. Szczegóły znajdziesz w [Polityce prywatności](privacy)."
     }
   ],
   "footer_privacy": "Polityka prywatności",

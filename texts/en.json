@@ -74,12 +74,12 @@
     {
       "icon": "person",
       "title": "An account only if you want one",
-      "text": "Without signing up, everything stays on your phone. With a Drivondo account your tariffs, zones, settings and orders are also saved on our server, ready for another phone."
+      "text": "Without signing up, your orders, tariffs and zones are kept only on your phone. With a Drivondo account your tariffs, zones, settings and orders are also saved on our server, ready for another phone."
     },
     {
       "icon": "shield",
       "title": "No ads",
-      "text": "No ads, no analytics, and we do not sell data. The details are in the [Privacy Policy](privacy)."
+      "text": "No ads, no advertising ID, and we do not sell data. To see what to improve, the app sends usage statistics to Google Analytics — never your name, email or location. The details are in the [Privacy Policy](privacy)."
     }
   ],
   "footer_privacy": "Privacy Policy",

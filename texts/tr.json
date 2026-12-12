@@ -63,11 +63,11 @@
     },
     {
       "title": "Hesap yalnızca isterseniz",
-      "text": "Kaydolmadan her şey telefonunuzda kalır. Drivondo hesabıyla tarifeleriniz, bölgeleriniz, ayarlarınız ve yolculuklarınız sunucumuza da kaydedilir; başka bir telefonda kullanıma hazır olur."
+      "text": "Kaydolmadan yolculuklarınız, tarifeleriniz ve bölgeleriniz yalnızca telefonunuzda kalır. Drivondo hesabıyla tarifeleriniz, bölgeleriniz, ayarlarınız ve yolculuklarınız sunucumuza da kaydedilir; başka bir telefonda kullanıma hazır olur."
     },
     {
       "title": "Reklam yok",
-      "text": "Reklam yok, analiz araçları yok, verileri de satmıyoruz. Ayrıntılar [Gizlilik Politikası’nda](privacy)."
+      "text": "Reklam yok, reklam kimliği yok, verileri de satmıyoruz. Neyi geliştirmemiz gerektiğini görmek için uygulama, kullanım istatistiklerini Google Analytics’e gönderir; adınızı, e-postanızı ve konumunuzu asla göndermez. Ayrıntılar [Gizlilik Politikası’nda](privacy)."
     }
   ],
   "footer_privacy": "Gizlilik Politikası",

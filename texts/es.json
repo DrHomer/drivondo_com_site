@@ -63,11 +63,11 @@
     },
     {
       "title": "La cuenta es opcional",
-      "text": "Sin registrarse, todo queda en su teléfono. Con una cuenta de Drivondo, sus tarifas, zonas, configuración y viajes se guardan también en nuestro servidor, listos para otro teléfono."
+      "text": "Sin registrarse, sus viajes, tarifas y zonas se guardan solo en su teléfono. Con una cuenta de Drivondo, sus tarifas, zonas, configuración y viajes se guardan también en nuestro servidor, listos para otro teléfono."
     },
     {
       "title": "Sin anuncios",
-      "text": "Sin anuncios ni analítica, y no vendemos datos. Los detalles están en la [Política de privacidad](privacy)."
+      "text": "Sin anuncios ni ID de publicidad, y no vendemos datos. Para saber qué mejorar, la app envía estadísticas de uso a Google Analytics, nunca su nombre, su correo ni su ubicación. Los detalles están en la [Política de privacidad](privacy)."
     }
   ],
   "footer_privacy": "Política de privacidad",

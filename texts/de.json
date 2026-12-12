@@ -63,11 +63,11 @@
     },
     {
       "title": "Konto nur, wenn du willst",
-      "text": "Ohne Registrierung bleibt alles auf deinem Handy. Mit einem Drivondo-Konto werden deine Tarife, Zonen, Einstellungen und Aufträge zusätzlich auf unserem Server gespeichert – bereit für ein anderes Handy."
+      "text": "Ohne Registrierung bleiben deine Aufträge, Tarife und Zonen nur auf deinem Handy. Mit einem Drivondo-Konto werden deine Tarife, Zonen, Einstellungen und Aufträge zusätzlich auf unserem Server gespeichert – bereit für ein anderes Handy."
     },
     {
       "title": "Keine Werbung",
-      "text": "Keine Werbung, keine Analyse-Tools, und wir verkaufen keine Daten. Einzelheiten stehen in der [Datenschutzerklärung](privacy)."
+      "text": "Keine Werbung, keine Werbe-ID, und wir verkaufen keine Daten. Damit wir sehen, was wir verbessern sollen, sendet die App Nutzungsstatistiken an Google Analytics – nie deinen Namen, deine E-Mail-Adresse oder deinen Standort. Einzelheiten stehen in der [Datenschutzerklärung](privacy)."
     }
   ],
   "footer_privacy": "Datenschutzerklärung",

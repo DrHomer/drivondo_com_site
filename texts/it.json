@@ -61,11 +61,11 @@
     },
     {
       "title": "Un account solo se lo vuoi",
-      "text": "Senza registrazione tutto resta sul telefono. Con un account Drivondo le tariffe, le zone, le impostazioni e le corse vengono salvate anche sul nostro server, pronte per un altro telefono."
+      "text": "Senza registrazione le corse, le tariffe e le zone restano solo sul telefono. Con un account Drivondo le tariffe, le zone, le impostazioni e le corse vengono salvate anche sul nostro server, pronte per un altro telefono."
     },
     {
       "title": "Niente pubblicità",
-      "text": "Niente pubblicità, niente analisi, e non vendiamo i dati. I dettagli sono nell’[Informativa sulla privacy](privacy)."
+      "text": "Niente pubblicità né ID pubblicitario, e non vendiamo i dati. Per capire cosa migliorare, l’app invia statistiche d’uso a Google Analytics, mai il tuo nome, la tua email o la tua posizione. I dettagli sono nell’[Informativa sulla privacy](privacy)."
     }
   ],
   "footer_privacy": "Informativa sulla privacy",

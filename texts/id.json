@@ -63,11 +63,11 @@
     },
     {
       "title": "Akun hanya jika Anda mau",
-      "text": "Tanpa mendaftar, semuanya tetap di ponsel Anda. Dengan akun Drivondo, tarif, zona, pengaturan, dan order Anda juga disimpan di server kami, siap untuk ponsel lain."
+      "text": "Tanpa mendaftar, order, tarif, dan zona Anda hanya tersimpan di ponsel Anda. Dengan akun Drivondo, tarif, zona, pengaturan, dan order Anda juga disimpan di server kami, siap untuk ponsel lain."
     },
     {
       "title": "Tanpa iklan",
-      "text": "Tanpa iklan, tanpa analitik, dan kami tidak menjual data. Rinciannya ada di [Kebijakan Privasi](privacy)."
+      "text": "Tanpa iklan, tanpa ID iklan, dan kami tidak menjual data. Agar kami tahu apa yang perlu diperbaiki, aplikasi mengirim statistik penggunaan ke Google Analytics, tetapi tidak pernah nama, email, atau lokasi Anda. Rinciannya ada di [Kebijakan Privasi](privacy)."
     }
   ],
   "footer_privacy": "Kebijakan Privasi",

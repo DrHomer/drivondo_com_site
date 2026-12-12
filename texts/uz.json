@@ -61,11 +61,11 @@
     },
     {
       "title": "Hisob — xohishingizga ko‘ra",
-      "text": "Ro‘yxatdan o‘tmasangiz, hammasi telefonda qoladi. Drivondo hisobi bilan tariflar, hududlar, sozlamalar va buyurtmalar serverimizda ham saqlanadi — boshqa telefonda kerak bo‘ladi."
+      "text": "Ro‘yxatdan o‘tmasangiz, buyurtmalar, tariflar va hududlar faqat telefonda saqlanadi. Drivondo hisobi bilan tariflar, hududlar, sozlamalar va buyurtmalar serverimizda ham saqlanadi — boshqa telefonda kerak bo‘ladi."
     },
     {
       "title": "Reklamasiz",
-      "text": "Hech qanday reklama va analitika yo‘q, ma’lumotlarni sotmaymiz. Batafsil — [maxfiylik siyosatida](privacy)."
+      "text": "Hech qanday reklama va reklama identifikatori yo‘q, ma’lumotlarni sotmaymiz. Nimani yaxshilash kerakligini bilish uchun ilova foydalanish statistikasini Google Analytics xizmatiga yuboradi — ismingiz, pochtangiz yoki joylashuvingizni hech qachon yubormaydi. Batafsil — [maxfiylik siyosatida](privacy)."
     }
   ],
   "footer_privacy": "Maxfiylik siyosati",

@@ -61,11 +61,11 @@
     },
     {
       "title": "Conta só se você quiser",
-      "text": "Sem cadastro, tudo fica no seu celular. Com uma conta Drivondo, suas tarifas, zonas, configurações e corridas também são salvas no nosso servidor, prontas para outro celular."
+      "text": "Sem cadastro, suas corridas, tarifas e zonas ficam só no seu celular. Com uma conta Drivondo, suas tarifas, zonas, configurações e corridas também são salvas no nosso servidor, prontas para outro celular."
     },
     {
       "title": "Sem anúncios",
-      "text": "Sem anúncios, sem análise de uso, e não vendemos dados. Os detalhes estão na [Política de Privacidade](privacy)."
+      "text": "Sem anúncios, sem ID de publicidade, e não vendemos dados. Para saber o que melhorar, o app envia estatísticas de uso ao Google Analytics, nunca seu nome, e-mail ou localização. Os detalhes estão na [Política de Privacidade](privacy)."
     }
   ],
   "footer_privacy": "Política de Privacidade",

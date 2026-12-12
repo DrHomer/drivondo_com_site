@@ -63,11 +63,11 @@
     },
     {
       "title": "Un compte seulement si vous le voulez",
-      "text": "Sans inscription, tout reste sur votre téléphone. Avec un compte Drivondo, vos tarifs, zones, paramètres et courses sont aussi enregistrés sur notre serveur, prêts pour un autre téléphone."
+      "text": "Sans inscription, vos courses, tarifs et zones restent uniquement sur votre téléphone. Avec un compte Drivondo, vos tarifs, zones, paramètres et courses sont aussi enregistrés sur notre serveur, prêts pour un autre téléphone."
     },
     {
       "title": "Sans publicité",
-      "text": "Pas de publicité, pas d’outils d’analyse, et nous ne vendons pas de données. Les détails sont dans la [Politique de confidentialité](privacy)."
+      "text": "Pas de publicité, pas d’identifiant publicitaire, et nous ne vendons pas de données. Pour savoir quoi améliorer, l’application envoie des statistiques d’utilisation à Google Analytics, jamais votre nom, votre e-mail ni votre position. Les détails sont dans la [Politique de confidentialité](privacy)."
     }
   ],
   "footer_privacy": "Politique de confidentialité",
