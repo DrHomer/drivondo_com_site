@@ -39,21 +39,27 @@
   </header>
 
   <main>
-    <section class="hero">
-      <h1>Drivondo Driver <span class="tagline">{{tagline}}</span></h1>
-      <p class="lead">{{lead}}</p>
+    <section class="hero app">
+      <div>
+        <h1>Drivondo Driver <span class="tagline">{{tagline}}</span></h1>
+        <p class="lead">{{lead}}</p>
 
-      <div class="get">
-        <div class="stores">
-          <a class="badge" href="{{play}}" target="_blank" rel="noopener"><img src="{{root}}google-play-badge-{{code}}.png" alt="{{badge_alt}}" width="{{badge_width}}" height="56"></a>
-          <span class="soon" title="{{appstore_label}}"><small>{{appstore_note}}</small><b>App Store</b></span>
+        <div class="get">
+          <div class="stores">
+            <a class="badge" href="{{play}}" target="_blank" rel="noopener"><img src="{{root}}google-play-badge-{{code}}.png" alt="{{badge_alt}}" width="{{badge_width}}" height="56"></a>
+            <span class="soon" title="{{appstore_label}}"><small>{{appstore_note}}</small><b>App Store</b></span>
+          </div>
+          <figure class="qr">
+            <img src="{{root}}qr-google-play.svg" alt="{{qr_alt}}" width="124" height="124">
+            <figcaption>{{qr_caption}}</figcaption>
+          </figure>
         </div>
-        <figure class="qr">
-          <img src="{{root}}qr-google-play.svg" alt="{{qr_alt}}" width="124" height="124">
-          <figcaption>{{qr_caption}}</figcaption>
-        </figure>
+        <p class="sys">{{system_note}}</p>
       </div>
-      <p class="sys">{{system_note}}</p>
+      <picture class="screen">
+        <source srcset="{{root}}screen-dark.webp" media="(prefers-color-scheme: dark)">
+        <img src="{{root}}screen-light.webp" alt="Drivondo Driver. {{tagline}}" width="540" height="1200">
+      </picture>
     </section>
 
     <a class="video" href="https://www.youtube.com/watch?v={{video_id}}" data-video="{{video_id}}" data-title="{{video_title}}" aria-label="{{video_play}}: {{video_title}}" target="_blank" rel="noopener">

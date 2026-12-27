@@ -6,7 +6,10 @@
   templates/icons.json  the icons of the features: 24 x 24 stroke paths by name
   templates/lang.js     the script that picks the language, put into every page
   texts/<code>.json     the texts of one language; en.json is the original
-  static/               the files that go to the site as they are
+  static/               the files that go to the site as they are; among them
+                        screen-dark.webp and screen-light.webp, the app as it
+                        looks (540 x 1200), and og.jpg, the picture of a link
+                        to the site (1200 x 675)
   public/               the site: made anew at every run, never edited by hand
 
 English is the page at the root, every other language has a folder named by
