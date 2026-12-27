@@ -79,6 +79,10 @@ h1 { margin: 0; font-size: clamp(36px, 8vw, 52px); line-height: 1.1; letter-spac
 /* The code stays black on white in the dark too: cameras read it that way. */
 .qr img { flex: none; width: 124px; height: 124px; border: 1px solid var(--line); border-radius: 8px; }
 .sys { margin: 16px 0 0; color: var(--text2); font-size: 15px; }
+/* The app as it looks, in the theme of the page: beside the words, under
+   them where there is no room for both. */
+.app { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 40px; }
+.screen img { display: block; width: 214px; height: auto; border: 5px solid #0b0e12; border-radius: 28px; box-shadow: 0 0 0 1px var(--line), 0 18px 44px rgba(0, 0, 0, 0.28); }
 
 /* The video: a picture with a play button, YouTube's player after a press
    (video.js). */
@@ -111,6 +115,10 @@ footer p { margin: 4px 0; }
    one stay apart in a page written from right to left. */
 footer span { unicode-bidi: isolate; }
 
+@media (max-width: 760px) {
+  .app { display: block; }
+  .screen img { width: 240px; margin: 36px auto 0; }
+}
 @media (max-width: 480px) {
   .hero { padding-top: 24px; }
   .lead { font-size: 18px; }
